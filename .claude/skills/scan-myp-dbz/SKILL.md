@@ -96,7 +96,7 @@ EN no MYP → o grupo é grande em edições mas rápido na prática.)
 
 ### Rota nuvem (workflow_dispatch — sempre estes inputs)
 
-Disparar `dbz-scan.yml` no repo `matheuscllm-lgtm/myp-arbitrage-scanner`,
+Disparar `dbz-scan.yml` no repo `matheus-tcg/myp-arbitrage-scanner`,
 `ref: main`, com EXATAMENTE:
 - `sections` = a(s) seção(ões) do grupo escolhido (ex.: `dbsfusion`);
 - `editions` = a lista verbatim do grupo (seção acima), com as aspas;

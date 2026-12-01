@@ -96,7 +96,7 @@ lançamento; rode este grupo com expectativa de poucos hits.)
 
 ### Rota nuvem (workflow_dispatch — sempre estes inputs)
 
-Disparar `op-scan.yml` no repo `matheuscllm-lgtm/myp-arbitrage-scanner`,
+Disparar `op-scan.yml` no repo `matheus-tcg/myp-arbitrage-scanner`,
 `ref: main`, com EXATAMENTE:
 - `editions` = a lista verbatim do grupo escolhido (seção acima), com as
   aspas;

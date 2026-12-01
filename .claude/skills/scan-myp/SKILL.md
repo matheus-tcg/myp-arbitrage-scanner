@@ -87,7 +87,7 @@ filtro é OR.)
 
 ### Rota nuvem (workflow_dispatch — sempre estes inputs)
 
-Disparar `quick-scan.yml` no repo `matheuscllm-lgtm/myp-arbitrage-scanner`,
+Disparar `quick-scan.yml` no repo `matheus-tcg/myp-arbitrage-scanner`,
 `ref: main`, com EXATAMENTE:
 - `editions` = a lista verbatim do grupo escolhido (seção acima);
 - `chunk_total` = `"6"` (fixo);

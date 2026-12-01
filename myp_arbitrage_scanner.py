@@ -569,7 +569,7 @@ PTCG_API_BASE = "https://api.pokemontcg.io/v2/cards/"
 # (`_real_tcg_brl`, override, margem) é reusado sem mudança.
 # ══════════════════════════════════════════════════════════════════════
 TCGCSV_BASE = "https://tcgcsv.com/tcgplayer/3"  # categoria 3 = Pokémon
-TCGCSV_USER_AGENT = "myp-arbitrage-scanner/5.16 (+github.com/matheuscllm-lgtm/myp-arbitrage-scanner)"
+TCGCSV_USER_AGENT = "myp-arbitrage-scanner/5.16 (+github.com/matheus-tcg/myp-arbitrage-scanner)"
 
 # setcode pokemontcg.io → abreviação tcgcsv (confirmado 2026-06-21 contra
 # /groups: sv7=SCR=Stellar Crown, me2pt5=ASC=Ascended Heroes, etc.). Quando o

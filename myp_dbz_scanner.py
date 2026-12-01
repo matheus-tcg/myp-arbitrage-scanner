@@ -111,7 +111,7 @@ TCGCSV_DBZ_BASE = "https://tcgcsv.com/tcgplayer"
 # tcgcsv exige User-Agent identificando a aplicação (sem ele = 401).
 TCGCSV_DBZ_USER_AGENT = (
     "myp-arbitrage-scanner-dbz/1.0 "
-    "(+github.com/matheuscllm-lgtm/myp-arbitrage-scanner)"
+    "(+github.com/matheus-tcg/myp-arbitrage-scanner)"
 )
 
 MARGIN_THRESHOLD_DBZ = 0.30   # 30% margem mínima SOBRE A VENDA (fração interna)
