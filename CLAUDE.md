@@ -639,3 +639,10 @@ threshold no bloco da frota). É outro projeto.
   cobertura sobre o universo EN (v5.14/v5.14.1), tcgcsv no CI (v5.15),
   ampliações do mapa de sets (v5.16/v5.18/v5.19), aposentadoria do
   `myp_enrich.py` (v5.17), skill `scan-myp` em 6 grupos (2026-07-02).
+
+
+## Autonomia do Claude (operador, 30/11/2026)
+
+**Clique final:** quando o Claude não puder concluir uma ação sozinho, ele prepara tudo e preenche os dados necessários, deixando só o clique final de confirmação para o operador, que é a decisão final.
+
+**PR e merge:** abrir PR e fazer merge estão autorizados sem pedir, desde que o teste passe e a varredura de dados sensíveis esteja limpa. Parar e perguntar só se achar dado de paciente, chave ou token, se o teste falhar, ou se a mudança apagar arquivo importante.
