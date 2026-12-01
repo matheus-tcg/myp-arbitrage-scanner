@@ -170,7 +170,7 @@ def fmt_pct(v) -> str:
 
 def build_markdown(xlsx: str, output: str, scan_type: str,
                    run_id: str = "",
-                   repo: str = "matheuscllm-lgtm/myp-arbitrage-scanner") -> int:
+                   repo: str = "matheus-tcg/myp-arbitrage-scanner") -> int:
     """Gera o markdown de ENTREGA a partir do XLSX consolidado.
 
     Extraído do antigo main() (v5.11.1) pra ser testável sem argv/subprocess.
@@ -618,7 +618,7 @@ def main() -> int:
                         help="Tipo do scan (afeta título + tags)")
     parser.add_argument("--run-id", default="",
                         help="GH Actions run ID (link no markdown)")
-    parser.add_argument("--repo", default="matheuscllm-lgtm/myp-arbitrage-scanner",
+    parser.add_argument("--repo", default="matheus-tcg/myp-arbitrage-scanner",
                         help="Repo GH pra link do artifact")
     args = parser.parse_args()
     return build_markdown(

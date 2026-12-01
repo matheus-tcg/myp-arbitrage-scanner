@@ -21,7 +21,7 @@ from openpyxl import load_workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.formatting.rule import ColorScaleRule, CellIsRule
 
-XLSX = r"C:\Users\mathe\myp-arbitrage-scanner\myp_arbitrage_20260515_weekly.xlsx"
+XLSX = r"C:\Users\mathe\tcg\myp-arbitrage-scanner\myp_arbitrage_20260515_weekly.xlsx"
 CACHE_DIR = Path(r"C:\Users\mathe\AppData\Local\Temp\pc_cache")
 CACHE_DIR.mkdir(exist_ok=True)
 

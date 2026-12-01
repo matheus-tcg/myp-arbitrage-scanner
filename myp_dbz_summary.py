@@ -138,7 +138,7 @@ def row_flags(c: dict) -> list[str]:
 
 
 def build_markdown(xlsx: str, output: str, run_id: str = "",
-                   repo: str = "matheuscllm-lgtm/myp-arbitrage-scanner") -> int:
+                   repo: str = "matheus-tcg/myp-arbitrage-scanner") -> int:
     xlsx_path = Path(xlsx)
     if not xlsx_path.exists():
         print(f"ERROR: XLSX não encontrado: {xlsx_path}", file=sys.stderr)
@@ -342,7 +342,7 @@ def main() -> int:
     parser.add_argument("xlsx", help="XLSX do myp_dbz_scanner.py")
     parser.add_argument("-o", "--output", required=True, help=".md de saída")
     parser.add_argument("--run-id", default="", help="GH Actions run ID")
-    parser.add_argument("--repo", default="matheuscllm-lgtm/myp-arbitrage-scanner")
+    parser.add_argument("--repo", default="matheus-tcg/myp-arbitrage-scanner")
     args = parser.parse_args()
     return build_markdown(xlsx=args.xlsx, output=args.output,
                           run_id=args.run_id, repo=args.repo)

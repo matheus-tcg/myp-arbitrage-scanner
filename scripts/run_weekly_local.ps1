@@ -8,7 +8,7 @@
 $ErrorActionPreference = "Continue"
 $env:PYTHONIOENCODING = "utf-8"
 
-$scannerDir = "C:\Users\mathe\myp-arbitrage-scanner"
+$scannerDir = "C:\Users\mathe\tcg\myp-arbitrage-scanner"
 $downloadsDir = "C:\Users\mathe\Downloads"
 $stamp = Get-Date -Format "yyyyMMdd_HHmm"
 $xlsxPath = "$downloadsDir\myp_weekly_${stamp}.xlsx"

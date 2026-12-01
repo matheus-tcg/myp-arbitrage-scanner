@@ -36,7 +36,7 @@ completo na seção 📤 lá embaixo. Contrato fleet-wide no `~/.claude/CLAUDE.m
 
 ## 🛰️ Convenções da frota (cross-scanner)
 
-> **Manual completo** (repo público): https://github.com/matheuscllm-lgtm/scanners-commons — erros comuns, referências de preço, chaves, GitHub Actions e modelo de entrega de TODOS os scanners. Cópia-mestra local (PC do operador): `C:\Users\mathe\scanners-commons\`.
+> **Manual completo** (repo público): https://github.com/matheus-tcg/scanners-commons — erros comuns, referências de preço, chaves, GitHub Actions e modelo de entrega de TODOS os scanners. Cópia-mestra local (PC do operador): `C:\Users\mathe\tcg\scanners-commons\`.
 
 Invariantes que valem para TODOS os scanners:
 
@@ -71,7 +71,7 @@ sessão** (`SESSION-HANDOFF-<data>.md`): se for manter um handoff, atualize o
 
 ## Este é o repo canônico
 
-`matheuscllm-lgtm/myp-arbitrage-scanner` é a **fonte de verdade única** do MYP
+`matheus-tcg/myp-arbitrage-scanner` é a **fonte de verdade única** do MYP
 scanner (extraído do antigo monorepo `tcg-arbitrage-scanners` em 2026-05-13).
 Se você encontrar um `myp_arbitrage_scanner.py` em qualquer outro lugar
 (`tcg-arbitrage-scanners`, `Scripts/`, cópia em Drive/Obsidian), é **STALE
@@ -383,7 +383,7 @@ python myp_summary.py results/<scan>.xlsx --type weekly -o results/<scope>-<data
   argparse.
 - `-o`/`--output` é **obrigatório** (o script grava o `.md`; você abre/cola o conteúdo).
 - Flags opcionais: `--run-id` (carimba o run do workflow no markdown) e
-  `--repo` (default `matheuscllm-lgtm/myp-arbitrage-scanner`).
+  `--repo` (default `matheus-tcg/myp-arbitrage-scanner`).
 - O markdown gerado é o que você entrega no chat (terminal **ou** app). Lembre:
   **entrega = tabela na plataforma**, arquivo `.xlsx`/`.csv` **só** se o operador
   pedir explicitamente.

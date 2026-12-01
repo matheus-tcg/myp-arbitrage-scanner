@@ -994,7 +994,7 @@ proveniência o `TCG US$` do v5.11.1 já cobre). #25 fechado em favor deste.
 
 ## v5.11.2 — 2026-06-10 — Coluna "TCG URL" no XLSX + sleep adaptativo pokemontcg.io
 
-Motivação: o **scanner integrado** (`~/integrated-scanner`) consome o XLSX deste
+Motivação: o **scanner integrado** (`~/tcg/integrated-scanner`) consome o XLSX deste
 scanner lendo por nome de header (dict-by-name) — hyperlink de célula não
 sobrevive a essa leitura, então os deals MYP saíam **sem Link TCG** na tabela
 unificada. E o quick do integrado media **71 min** no MYP, em parte por sleeps

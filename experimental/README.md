@@ -36,7 +36,7 @@ Aquele repo está em Phase 6 com TDD estruturado (adapter PriceCharting sendo co
 ## Como rodar
 
 ```bash
-cd C:/Users/mathe/myp-arbitrage-scanner
+cd C:/Users/mathe/tcg/myp-arbitrage-scanner
 PYTHONIOENCODING=utf-8 ./.venv/Scripts/python.exe experimental/ev_scanner_v01.py
 ```
 
